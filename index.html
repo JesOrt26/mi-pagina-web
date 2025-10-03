@@ -4,47 +4,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre Mí</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <h1>PRESENTACION</h1>
-     <img src="yo.jpg" alt="Foto en la que aparece Jesus Ortiz" width="10%" height="6%"><br>
-    <H2>¡Hola! Mi nombre es Jesús Ortiz</H2>
-    <P> Tengo 21 años, soy de Santa Marta, Magdalena. Me caracterizo como un joven comprometido, proactivo y orientado a resultados. 
+    <center><img src="yo.jpg" alt="Foto en la que aparece Jesus Ortiz"><br></center>
+    <h2>¡Hola! Mi nombre es Jesús Ortiz</h2>
+
+    <div class="ajuste">
+
+        <P> Tengo 21 años, soy de Santa Marta, Magdalena. Me caracterizo como un joven comprometido, proactivo y orientado a resultados. 
         A lo largo de mi trayectoria, me he caracterizado por mi responsabilidad, ética de trabajo y habilidades interpersonales 
         que me permiten desenvolverme eficazmente en equipos multidisciplinarios. Me motiva asumir nuevos retos y contribuir al
         crecimiento de las organizaciones a través de soluciones prácticas, innovación y liderazgo. Mi objetivo es seguir desarrollándome 
         profesionalmente, aportando valor y aprendiendo en cada etapa de mi carrera.</P>
 
-    <h2>Mis Redes Sociales</h2>
+    </div>   
 
-    <footer>
+    <div>
+
+        <h2>Pasatiempos</h2>
 
         <ul>
-            <li><a href="https://www.facebook.com/jesusmanuel.ortizsierra.7" target="_blank">Perfil de Facebook</a><br></li>
-            <li><a href="https://www.instagram.com/j.ortizsierra/" target="_blank">Perfil de Instagram</a></li>
+            <li>Jugar Futbol</li>
+            <li>Escuchar Música</li>
+            <li>Hacer ruta en Bicicleta</li>
         </ul>
 
-    </footer>    
+    </div><br>
 
-    <h2>Pasatiempos</h2>
+    <div>
 
-    <ul>
-        <li>Jugar Futbol</li>
-        <li>Escuchar Música</li>
-        <li>Hacer ruta en Bicicleta</li>
-    </ul>
+        <h2>Pendientes Diarios</h2>
 
-    <h2>Pendientes Diarios</h2>
+        <ol>
+            <li>Ir a clases de programación de lunes a viernes a las 8:00 AM</li>
+            <li>Llegar a la empresa a trabajar a las 11:00 AM </li>
+            <li>Llegar a la casa a las 7:00 PM a hacer la cena</li>
+        </ol>
 
-    <ol>
-        <li>Ir a clases de programación de lunes a viernes a las 8:00 AM</li>
-        <li>Llegar a la empresa a trabajar a las 11:00 AM </li>
-        <li>Llegar a la casa a las 7:00 PM a hacer la cena</li>
-    </ol>
+    </div><br>
 
-    <table border="3">
+    <div class="tabla">
+
+    <table border="2">
 
         <tr>
             <th>LUNES</th>
@@ -81,19 +86,33 @@
 
     </table><br>
 
-    <h2>Digite sus datos para contactarlo</h2>
+    </div>
 
     <form action="">
 
-        <label for="">Nombres y Apellidos:</label>
-        <input type="text"><br><br>
-        <label for="">¿Como le puedo ayudar?</label>
-        <input type="text"><br><br>
-        <label for="">Correo</label>
-        <input type="email"><br><br>
-        <button type="submit">Enviar</button>
+        <fieldset>
+            <legend>Contáctame</legend><br>
+            <label for="">Nombre Completo:</label>
+            <input type="text"><br><br>
+            <label for="">Número de Teléfono:</label>
+            <input type="tel"><br><br>
+            <label for="">Correo electrónico:</label>
+            <input type="email"><br><br>
+            <button type="submit">Enviar</button>
+        </fieldset>
 
     </form>
+
+    <h2>Mis Redes Sociales</h2>
+
+    <footer>
+
+        <ul>
+            <li><a href="https://www.facebook.com/jesusmanuel.ortizsierra.7" target="_blank">Perfil de Facebook</a><br></li>
+            <li><a href="https://www.instagram.com/j.ortizsierra/" target="_blank">Perfil de Instagram</a></li>
+        </ul>
+
+    </footer> 
     
 </body>
 </html>
